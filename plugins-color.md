@@ -52,7 +52,30 @@ new ColorPlugin(editor) {
 }.apply();
 ```
 Colors keywords of your editor will be red.<br />
-
-
-
+# Additionnal examples
+Solarized theme, as defined upper
+```java
+        new ColorPlugin(editor) {
+            public HashMap<Integer, Integer> getColors() {
+                return new HashMap<Integer, Integer>() {{
+                    put(R.styleable.CodeEditor_widget_color_base03, 0xFF002b36);
+                    put(R.styleable.CodeEditor_widget_color_base02, 0xFF073642);
+                    put(R.styleable.CodeEditor_widget_color_base01, 0xFF586e75);
+                    put(R.styleable.CodeEditor_widget_color_base00, 0xFF657b83);
+                    put(R.styleable.CodeEditor_widget_color_base0, 0xFF839496);
+                    put(R.styleable.CodeEditor_widget_color_base1, 0xFF93a1a1);
+                    put(R.styleable.CodeEditor_widget_color_base2, 0xFFeee8d5);
+                    put(R.styleable.CodeEditor_widget_color_base3, 0xFFfdf6e3);
+                    put(KEYWORD, 0xFFb58900);
+                    put(SECONDARY_KEYWORD,0xFFcb4b16);
+                    put(UNDERLINE,0xFFdc322f);
+                    put(ID_VARIABLE, 0xFFd33682);
+                    put(ID_CLASS, 0xFF6c71c4);
+                    put(ID_FUNCT,0xFF268bd2);
+                    put(LITERAL,0xFF2aa198);
+                    put(PUNCT,0xFF859900);
+                }};
+            }
+        }.apply();
+```
 
