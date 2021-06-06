@@ -41,6 +41,18 @@ Then you have to setup CodeEditor theme like so:<br />
 RedKeywords theme = new RedKeywords(codeEditor);
 theme.apply();
 ```
+Or in a one call concise way:
+```java
+        new ColorPlugin(editor) {
+            @Nullable
+            @Override
+            public HashMap<Integer, Integer> getColors() {
+                return new HashMap<Integer, Integer>() {{
+                    put(KEYWORD, 0xffff0000);
+                }};
+            }
+        }.apply();
+```
 Colors keywords of your editor will be red.<br />
 
 
