@@ -6,3 +6,4 @@
 ### Plugins
 - [Color](plugins-color)<br />
 - [Loopback](plugins-loopback)<br />
+- [UserInput](plugins-userinput)<br />
