@@ -1,14 +1,14 @@
 # Theme colors
 CodeEditor use theming convention from [solarized theme](https://ethanschoonover.com/solarized/).<br />
-<img src="https://raw.githubusercontent.com/altercation/solarized/master/img/solarized-palette.png" />
+<img src="https://raw.githubusercontent.com/altercation/solarized/master/img/solarized-palette.png" /><br />
 A color is thus a basic scheme:<br />
  base*   : Background colors and normal text display.<br />
  accent* : Language analysis mostly.<br />
 
 By convention:
-  - keyword           : accent1<br />
-  - secondary keyword : accent2<br />
-  - underline         : accent3<br />
+  - keyword           : accent1 yellow<br />
+  - secondary keyword : accent2 orange<br />
+  - underline         : accent3 red<br />
   - id variable       : accent4<br />
   - id class          : accent5<br />
   - id function       : accent6<br />
