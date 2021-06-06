@@ -29,7 +29,7 @@ public class RedKeywords extends ColorPlugin {
 
     @Override
     public HashMap<Integer, Integer> getColors() {
-        new HashMap<Integer, Integer>() {{
+        return new HashMap<Integer, Integer>() {{
             put(KEYWORD, 0xffff0000);
         }};
     }
