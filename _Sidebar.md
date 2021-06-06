@@ -5,3 +5,4 @@
 [Code structure](code-structure)<br />
 ### Plugins
 - [Color](plugins-color)<br />
+- [Loopback](plugins-loopback)<br />
