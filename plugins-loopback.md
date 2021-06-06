@@ -1,5 +1,7 @@
+# Loopback
 Loopback plugin is very simple, it is used for inter plugins communication.<br />
-Let's say to plugin wants to communicate : <br />
+Let's say to plugin PluginA, PluginB wants to communicate : <br />
+# Java plugin
 ```java
 class PluginB extends Plugin {
 
