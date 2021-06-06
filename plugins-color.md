@@ -28,11 +28,10 @@ public class RedKeywords extends ColorPlugin {
     }
 
     @Override
-    public void apply() {
-        HashMap<Integer, Integer> colors = new HashMap<Integer, Integer>() {{
-            put(KEYWORD, 0xFFFF0000);
+    public HashMap<Integer, Integer> getColors() {
+        new HashMap<Integer, Integer>() {{
+            put(KEYWORD, 0xffff0000);
         }};
-        emit(new ColorSchemeEvent(ColorSchemeEvent.UPDATE_THEME,colors));
     }
 }
 ```
