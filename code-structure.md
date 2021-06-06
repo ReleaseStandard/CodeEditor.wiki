@@ -14,8 +14,8 @@ Events emit() dispatch() system is used by the plugin system and control widgets
 With the RedColors example plugin, we have the following system:<br />
 <img src="https://github.com/ReleaseStandard/CodeEditor/wiki/redcolors.png" /><br />
 **1** User can the method apply of his color plugin, ColorSchemeEvent is emitted.<br />
-**2** Event is enqueued in a priority queue, events are procedeed by priority.<br />.
-**3** Event is emitted on all widgets, here also by widget priority (some widget may have higher priority that orthers).<br />.
+**2** Event is enqueued in a priority queue, events are procedeed by priority.<br />
+**3** Event is emitted on all widgets, here also by widget priority (some widget may have higher priority that orthers).<br />
 **4** Each widget decide on his dispatch() method if he will accept the event based on his subscription parameters.<br />
 **5** The event queue of the colorWidget is processing events, handleDispatch() provide th implementation on how a plugin change the color scheme.
 # Plugin system
