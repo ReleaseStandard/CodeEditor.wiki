@@ -1,4 +1,7 @@
 **Menu**
 <br />
 <br />
-[Home]()
+[Home]()<br />
+[Plugins](plugins)
+- [Intro](plugins-intro)
+- [Color](plugins-color)
