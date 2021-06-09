@@ -8,7 +8,7 @@ public class ChangeBackgroundOnScroll extends Plugin {
 
     public ChangeBackgroundOnScroll(CodeEditor editor) {
         super(editor);
-        subscribe(UserInputEvent.TYPE_USERINPUT);
+        subscribe(E_USERINPUT);
     }
 
 
