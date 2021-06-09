@@ -9,3 +9,5 @@
 - [Color](plugins-color)<br />
 - [Loopback](plugins-loopback)<br />
 - [UserInput](plugins-userinput)<br />
+- [WidgetManager](plugins-widgetmanager)<br />
+- [LineNumber](plugins-linenumber)<br />
