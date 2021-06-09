@@ -7,7 +7,7 @@ Normal plugins can interact with widgets based on an event system.<br />
 Avaliable widgets to interact with and various example are provided on the "widget" section of the wiki.<br />
 # My first plugin : red keywords
 Enough talks, here is an example of a ColorPlugin taken from Widgets/Colors section.
-```bash
+```java
 new ColorPlugin(editor) {
     public HashMap<Integer, Integer> getColors() {
          return new HashMap<Integer, Integer>() {{
