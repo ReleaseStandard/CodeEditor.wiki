@@ -6,7 +6,7 @@ For example to disable the line number panel from a plugin:<br />
 ```java
 public class DisableLineNumberPanelOnScaleEnd extends Plugin {
 
-    public ChangeBackgroundOnScroll(CodeEditor editor) {
+    public DisableLineNumberPanelOnScaleEnd(CodeEditor editor) {
         super(editor);
         subscribe(UserInputEvent.TYPE_USERINPUT);
     }
@@ -14,7 +14,7 @@ public class DisableLineNumberPanelOnScaleEnd extends Plugin {
 
     @Override
     protected void handleEventDispatch(Event e, String type, String subtype) {
-        if ( e.getSubType() == UserInputEvent.ONSCALEEND ) {
+        if ( subtype == UserInputEvent.ONSCALEEND ) {
             WidgetManagerEvent wme = new WidgetManagerEvent(WidgetManagerEvent.TOGGLE);
             wme.putArg("linenumberpanel");
             emit(wme);
