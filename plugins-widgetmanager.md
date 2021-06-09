@@ -4,7 +4,23 @@ WidgetManager is used to disable any widget : disable event reception + remove i
 # Java plugin
 For example to disable the line number panel from a plugin:<br />
 ```java
-WidgetManagerEvent wme = new WidgetManagerEvent(WidgetManagerEvent.TOGGLE);
-wme.putArg("linenumberpanel");
-emit(wme);
+public class DisableLineNumberPanelOnScaleEnd extends Plugin {
+
+    public ChangeBackgroundOnScroll(CodeEditor editor) {
+        super(editor);
+        subscribe(UserInputEvent.TYPE_USERINPUT);
+    }
+
+
+    @Override
+    protected void handleEventDispatch(Event e, String type, String subtype) {
+        if ( e.getSubType() == UserInputEvent.ONSCALEEND ) {
+            WidgetManagerEvent wme = new WidgetManagerEvent(WidgetManagerEvent.TOGGLE);
+            wme.putArg("linenumberpanel");
+            emit(wme);
+        }
+    }
+
+
+}
 ```
