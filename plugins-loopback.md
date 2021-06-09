@@ -5,22 +5,15 @@ Let's say to plugin PluginA, PluginB wants to communicate : <br />
 ```java
 class PluginB extends Plugin {
 
-    CodeEditor editor;
-    public PluginB(CodeEditor editor) { this.editor = editor; }
-    @Override
-    public boolean issubscribed(String type) {
-        return ( type == LoopbackEvent.TYPE_LOOPBACK );
+    public PluginB(CodeEditor editor) {
+         super(editor);
+         subscribe(LoopbackEvent.TYPE_LOOPBACK);
     }
-
-    @Override protected void handleEventEmit(Event e) {
-        editor.widgets.dispatch(e);
-    }
-    
     @Override
     protected void handleEventDispatch(Event e, String type, String subtype) {
-        if ( subtype == LoopbackEvent.PLUGINS_BROADCAST ) {
+        if ( subtype.equald(LoopbackEvent.PLUGINS_BROADCAST) ) {
             String arg = (String) e.getArg(0);
-            if ( arg == "loopbackFromPluginA" ) {
+            if ( arg.equals("loopbackFromPluginA") ) {
                 Logger.debug("Msg received from pluginA");
             }
         }
@@ -30,20 +23,14 @@ class PluginB extends Plugin {
 
 class PluginA extends Plugin {
 
-    CodeEditor editor;
-    public PluginA(CodeEditor editor) { this.editor = editor; }
-    @Override
-    public boolean issubscribed(String type) {
-        return ( type == UserInputEvent.TYPE_USERINPUT );
-    }
-
-    @Override protected void handleEventEmit(Event e) {
-        editor.widgets.dispatch(e);
+    public PluginA(CodeEditor editor) { 
+           super(editor);
+           subscribe(UserInputEvent.TYPE_USERINPUT);
     }
 
     @Override
     protected void handleEventDispatch(Event e, String type, String subtype) {
-        if ( subtype == UserInputEvent.ONDOUBLETAP ) {
+        if ( subtype.equals(UserInputEvent.ONDOUBLETAP) ) {
             LoopbackEvent le = new LoopbackEvent(LoopbackEvent.PLUGINS_BROADCAST));
             le.putArg("loopbackFromPluginA");
             emit(le);
