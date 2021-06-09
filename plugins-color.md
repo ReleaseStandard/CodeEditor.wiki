@@ -58,14 +58,14 @@ Solarized theme, as defined upper
         new ColorPlugin(editor) {
             public HashMap<Integer, Integer> getColors() {
                 return new HashMap<Integer, Integer>() {{
-                    put(R.styleable.CodeEditor_widget_color_base03, 0xFF002b36);
-                    put(R.styleable.CodeEditor_widget_color_base02, 0xFF073642);
-                    put(R.styleable.CodeEditor_widget_color_base01, 0xFF586e75);
-                    put(R.styleable.CodeEditor_widget_color_base00, 0xFF657b83);
-                    put(R.styleable.CodeEditor_widget_color_base0, 0xFF839496);
-                    put(R.styleable.CodeEditor_widget_color_base1, 0xFF93a1a1);
-                    put(R.styleable.CodeEditor_widget_color_base2, 0xFFeee8d5);
-                    put(R.styleable.CodeEditor_widget_color_base3, 0xFFfdf6e3);
+                    put(BASE03, 0xFF002b36);
+                    put(BASE02, 0xFF073642);
+                    put(BASE01, 0xFF586e75);
+                    put(BASE00, 0xFF657b83);
+                    put(BASE0, 0xFF839496);
+                    put(BASE1, 0xFF93a1a1);
+                    put(BASE2, 0xFFeee8d5);
+                    put(BASE3, 0xFFfdf6e3);
                     put(KEYWORD, 0xFFb58900);
                     put(SECONDARY_KEYWORD,0xFFcb4b16);
                     put(UNDERLINE,0xFFdc322f);
