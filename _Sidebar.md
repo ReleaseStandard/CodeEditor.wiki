@@ -5,6 +5,7 @@
 ### Developpement section
 - [Code structure](code-structure)<br />
 - [Debugging](debugging)<br />
+- [Plugins writing guide](plugins-guide)<br />
 ### Widgets
 - [Color](plugins-color)<br />
 - [Loopback](plugins-loopback)<br />
