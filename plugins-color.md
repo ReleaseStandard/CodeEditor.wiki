@@ -66,14 +66,14 @@ Solarized theme, as defined upper
                     put(BASE1, 0xFF93a1a1);
                     put(BASE2, 0xFFeee8d5);
                     put(BASE3, 0xFFfdf6e3);
-                    put(KEYWORD, 0xFFb58900);
-                    put(SECONDARY_KEYWORD,0xFFcb4b16);
-                    put(UNDERLINE,0xFFdc322f);
-                    put(ID_VARIABLE, 0xFFd33682);
-                    put(ID_CLASS, 0xFF6c71c4);
-                    put(ID_FUNCT,0xFF268bd2);
-                    put(LITERAL,0xFF2aa198);
-                    put(PUNCT,0xFF859900);
+                    put(ACCENT1, 0xFFb58900); // KEYWORD
+                    put(ACCENT2, 0xFFcb4b16); // SECONDARY_KEYWORD
+                    put(ACCENT3, 0xFFdc322f); // UNDERLINE
+                    put(ACCENT4, 0xFFd33682); // ID_VARIABLE
+                    put(ACCENT5, 0xFF6c71c4); // ID_CLASS
+                    put(ACCENT6, 0xFF268bd2); // ID_FUNCT
+                    put(ACCENT7, 0xFF2aa198); // LITERAL
+                    put(ACCENT8, 0xFF859900); // PUNCT
                 }};
             }
         }.apply();
