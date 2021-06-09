@@ -8,7 +8,7 @@ public class DisableLineNumberPanelOnScaleEnd extends Plugin {
 
     public DisableLineNumberPanelOnScaleEnd(CodeEditor editor) {
         super(editor);
-        subscribe(UserInputEvent.TYPE_USERINPUT);
+        subscribe(E_USERINPUT);
     }
 
 
