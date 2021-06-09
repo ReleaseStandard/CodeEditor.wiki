@@ -7,7 +7,7 @@ class PluginB extends Plugin {
 
     public PluginB(CodeEditor editor) {
          super(editor);
-         subscribe(LoopbackEvent.TYPE_LOOPBACK);
+         subscribe(E_LOOPBACK);
     }
     @Override
     protected void handleEventDispatch(Event e, String type, String subtype) {
@@ -25,7 +25,7 @@ class PluginA extends Plugin {
 
     public PluginA(CodeEditor editor) { 
            super(editor);
-           subscribe(UserInputEvent.TYPE_USERINPUT);
+           subscribe(E_USERINPUT);
     }
 
     @Override
