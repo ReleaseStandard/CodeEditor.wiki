@@ -1,5 +1,28 @@
-# Tools
-TODO tools section
+# Setup the system
+## Android studio
+Create a new application in android studio : example empty activity.<br />
+Then add this to the toplevel build.gradle:<br/>
+```Gradle
+allprojects {
+  repositories {
+    ...
+    maven { url 'https://jitpack.io' }
+  }
+}
+ ```
+Then to your application level build.gradle:<br/>
+```Gradle
+dependencies {
+  implementation 'com.github.ReleaseStandard.CodeEditor:CodeEditor-editor:latest'
+}
+```
+Click "Sync now".<br />
+Now CodeEditor main classes should be imported into your application.<br />
+Verify with simple command in java file:<br />
+```java
+CodeEditor codeEditor;
+```
+
 # Plugin system
 In code editor some "system plugins" called widgets have been built. Writing system plugins can be difficult.<br />
 Users will find more interesting to write normal plugins.<br />
