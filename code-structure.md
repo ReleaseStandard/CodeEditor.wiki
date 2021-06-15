@@ -23,11 +23,17 @@ With the RedColors example plugin, we have the following system:<br />
 **5** The event queue of the colorWidget is processing events, handleDispatch() provide th implementation on how a plugin change the color scheme.
 ### Version control
 Plugin have a separate version control space : git submodule. Each plugin have it's own. So you can host plugin in a separate repo from CodeEditor ones. <br />
-ex: <br />
-app level build.gradle:<br />
+ex, app level build.gradle:<br />
 ```bash
 dependencies {
   implementation 'com.github.ReleaseStandard.CodeEditor:CodeEditor-editor:latest'
   implementation 'com.github.smartGuy:smartStuff:latest'
+}
+```
+ex, app level build.gradle:<br />
+```bash
+dependencies {
+  implementation 'com.github.ReleaseStandard.CodeEditor:CodeEditor-editor:latest'
+  implementation 'com.github.ReleaseStandard.CodeEditor:CodeEditor-language-java:latest'
 }
 ```
