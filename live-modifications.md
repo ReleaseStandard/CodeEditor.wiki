@@ -8,6 +8,11 @@ Then you must include the plugin you want to work on (eg work on java language p
 cd CodeEditor-application
 git submodule add https://github.com/ReleaseStandard/CodeEditor-language-java
 ```
+Register your plugin into codeeditor:<br />
+```java
+CodeEditor editor = findViewById();
+editor.plugins.put(new MyPlugin())
+```
 Then launch build to verify that all is good:<br />
 ```bash
 ./gradlew assemble
