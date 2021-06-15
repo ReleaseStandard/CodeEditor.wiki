@@ -2,10 +2,11 @@
 ### Guides
 - [Get started](Get-started)<br />
 - [How to customize your language for editor](How-to-customize-your-language-for-editor)<br />
+- [Live modifications](live-modifications)<br />
 ### Developpement section
 - [Code structure](code-structure)<br />
 - [Debugging](debugging)<br />
-- [Plugins writing guide](plugins-guide)<br />
+- [Write your own plugin](plugins-guide)<br />
 ### Widgets
 - [Color](plugins-color)<br />
 - [Loopback](plugins-loopback)<br />
