@@ -26,14 +26,14 @@ Plugin have a separate version control space : git submodule. Each plugin have i
 ex, app level build.gradle:<br />
 ```bash
 dependencies {
-  implementation 'com.github.ReleaseStandard.CodeEditor:CodeEditor-editor:latest'
+  implementation 'com.github.ReleaseStandard:CodeEditor-editor:latest'
   implementation 'com.github.smartGuy:smartStuff:latest'
 }
 ```
 ex, app level build.gradle:<br />
 ```bash
 dependencies {
-  implementation 'com.github.ReleaseStandard.CodeEditor:CodeEditor-editor:latest'
-  implementation 'com.github.ReleaseStandard.CodeEditor:CodeEditor-language-java:latest'
+  implementation 'com.github.ReleaseStandard:CodeEditor-editor:latest'
+  implementation 'com.github.ReleaseStandard:CodeEditor-language-java:latest'
 }
 ```
