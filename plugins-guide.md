@@ -13,7 +13,7 @@ allprojects {
 Then to your application level build.gradle:<br/>
 ```Gradle
 dependencies {
-  implementation 'com.github.ReleaseStandard.CodeEditor:CodeEditor-editor:latest'
+  implementation 'com.github.ReleaseStandard:CodeEditor-editor:latest'
 }
 ```
 Click "Sync now".<br />
@@ -29,7 +29,8 @@ Users will find more interesting to write normal plugins.<br />
 Normal plugins can interact with widgets based on an event system.<br />
 Avaliable widgets to interact with and various example are provided on the "widget" section of the wiki.<br />
 # My first plugin : red keywords
-Enough talks, here is an example of a ColorPlugin taken from Widgets/Colors section. It will change the current theme and put keywords to red.
+Enough talks, here is an example of a ColorPlugin taken from Widgets/Colors section.<br />
+It will change the current theme and put keywords to red.
 ```java
 new ColorPlugin(editor) {
     public HashMap<Integer, Integer> getColors() {
@@ -39,3 +40,33 @@ new ColorPlugin(editor) {
     }
 }.apply();
 ```
+# Plugin distribution
+You can distribute plugin via github and jitpack io:<br />
+Then your clients include use the plugin like this:<br />
+Top level gradle:<br />
+```Gradle
+allprojects {
+  repositories {
+    ...
+    maven { url 'https://jitpack.io' }
+  }
+}
+```
+app level gradle:<br />
+```Gradle
+dependencies {
+  implementation 'com.github.myname:repoNameOfThePlugin:tag'
+}
+```
+then in application main:<br />
+```java
+CodeEditor editor;
+editor.plugins.put(new MyAwesomePlugin());
+```
+That's all.<br />
+# Live modifications
+With last teck, you have to push code of your plugin to github, wait jitpackio build to see modification in your application, let's say [CodeEditor-application](https://github.com/ReleaseStandard/CodeEditor-application).<br />
+If you are interested into direct update plugins modifications, please check that [guide](live-modifications).
+
+
+
