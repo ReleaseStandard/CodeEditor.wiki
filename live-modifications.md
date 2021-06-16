@@ -18,8 +18,8 @@ cd CodeEditor
 ### On you own plugin
 ```bash
 cd CodeEditor/..
-git clone --depth=1 https://github.com/mygithub/CodeEditor-myplugin
+git clone --depth=1 https://github.com/smartGuy/CodeEditor-smartplugin
 cd CodeEditor
-./workon CodeEditor-myplugin
+./workon CodeEditor-smartplugin
 ```
-Then you can work on modification from the CodeEditor-myplugin directory.<br />
+Then you can work on modification from the CodeEditor-smartplugin directory.<br />
