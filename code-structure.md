@@ -22,7 +22,7 @@ With the RedColors example plugin, we have the following system:<br />
 **4** Each widget decide on his dispatch() method if he will accept the event based on his subscription parameters.<br />
 **5** The event queue of the colorWidget is processing events, handleDispatch() provide th implementation on how a plugin change the color scheme.
 ### Version control
-Plugin have a separate version control space : git submodule. Each plugin have it's own. So you can host plugin in a separate repo from CodeEditor ones. <br />
+Each plugin got it's own repository, like this all commits maid are relative to their topic. You can host plugin in a separate repo from CodeEditor ones. <br />
 ex, app level build.gradle:<br />
 ```bash
 dependencies {
