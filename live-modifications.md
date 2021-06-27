@@ -35,3 +35,12 @@ You have to sync IDE with files, you can use one of the following:<br />
 **Compilation of the [application](https://github.com/ReleaseStandard/CodeEditor-application) is working but [application](https://github.com/ReleaseStandard/CodeEditor-application) crash at runtime with a class/method not found**<br />
 This issue occur probably on a dependency of [editor](https://github.com/ReleaseStandard/CodeEditor-editor). You have to include theses missing dependencies in [application](https://github.com/ReleaseStandard/CodeEditor-application).<br />
 ex: jackson library. More details [here](https://developer.android.com/studio/projects/android-library#Considerations).<br />
+<br />
+**Still modifications doesn't propagate ?**<br />
+Then gradle probably won't update cached version of the build.<br />
+This is a last case solution because you will have to download again all gradle depdencies.<br />
+Close the studio then:<br />
+```bash
+rm -fr $HOME/.gradle/
+```
+Now start studio and wait gradle sync.<br />
