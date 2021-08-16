@@ -1,19 +1,20 @@
 # Setup the system
 ## Android studio
 Create a new application in android studio : example empty activity.<br />
-Then add this to the toplevel build.gradle:<br/>
+Then add this to the toplevel ```build.gradle```:<br/>
 ```Gradle
 allprojects {
   repositories {
     ...
     maven { url 'https://jitpack.io' }
+    mavenCentral()
   }
 }
  ```
-Then to your application level build.gradle:<br/>
+Then to your application level ```build.gradle```:<br/>
 ```Gradle
 dependencies {
-  implementation 'com.github.ReleaseStandard:CodeEditor-editor:latest'
+  implementation 'io.github.ReleaseStandard.CodeEditor:editor:+'
 }
 ```
 Click "Sync now".<br />
@@ -24,10 +25,10 @@ CodeEditor codeEditor;
 ```
 
 # Plugin system
-In code editor some "system plugins" called widgets have been built. Writing system plugins can be difficult.<br />
+In code editor some "system plugins" have been built. Writing system plugins can be difficult.<br />
 Users will find more interesting to write normal plugins.<br />
-Normal plugins can interact with widgets based on an event system.<br />
-Avaliable widgets to interact with and various example are provided on the "widget" section of the wiki.<br />
+Normal plugins can interact with system plugins based on an event system.<br />
+Avaliable system plugins to interact with and various example are provided on the "system plugin" section of the wiki.<br />
 # My first plugin : red keywords
 Enough talks, here is an example of a ColorPlugin taken from Widgets/Colors section.<br />
 It will change the current theme and put keywords to red.
