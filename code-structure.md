@@ -21,19 +21,3 @@ With the RedColors example plugin, we have the following system:<br />
 **3** Event is emitted on all widgets, here also by widget priority (some widget may have higher priority that orthers).<br />
 **4** Each widget decide on his dispatch() method if he will accept the event based on his subscription parameters.<br />
 **5** The event queue of the colorWidget is processing events, handleDispatch() provide th implementation on how a plugin change the color scheme.
-### Version control
-Each plugin got it's own repository, like this all commits maid are relative to their topic. You can host plugin in a separate repo from CodeEditor ones. <br />
-ex, app level build.gradle:<br />
-```bash
-dependencies {
-  implementation 'com.github.ReleaseStandard:CodeEditor-editor:latest'
-  implementation 'com.github.smartGuy:smartStuff:latest'
-}
-```
-ex, app level build.gradle:<br />
-```bash
-dependencies {
-  implementation 'com.github.ReleaseStandard:CodeEditor-editor:latest'
-  implementation 'com.github.ReleaseStandard:CodeEditor-language-java:latest'
-}
-```
