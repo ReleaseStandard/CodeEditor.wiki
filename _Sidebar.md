@@ -8,7 +8,7 @@
 - [Debugging](debugging)<br />
 - [Write your own plugin](plugins-guide)<br />
 - [Workflow](workflow)<br />
-### Widgets
+### System plugins
 - [Color](plugins-color)<br />
 - [Loopback](plugins-loopback)<br />
 - [UserInput](plugins-userinput)<br />
