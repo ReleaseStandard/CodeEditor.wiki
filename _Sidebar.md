@@ -8,9 +8,9 @@
 - [Debugging](debugging)<br />
 - [Write your own plugin](plugins-guide)<br />
 - [Workflow](workflow)<br />
-### [System plugins](SystemPlugins)
-- [Color](plugins-color)<br />
-- [Loopback](plugins-loopback)<br />
-- [UserInput](plugins-userinput)<br />
-- [WidgetManager](plugins-widgetmanager)<br />
-- [LineNumber](plugins-linenumber)<br />
+- ### [System plugins](SystemPlugins)
+  - [Color](plugins-color)<br />
+  - [Loopback](plugins-loopback)<br />
+  - [UserInput](plugins-userinput)<br />
+  - [WidgetManager](plugins-widgetmanager)<br />
+  - [LineNumber](plugins-linenumber)<br />
